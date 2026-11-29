@@ -442,5 +442,6 @@
   document.addEventListener('touchstart',function(e){var b=document.getElementById('lightbox'); if(!b||!b.classList.contains('open'))return; touchStartX=e.changedTouches[0].clientX;},{passive:true});
   document.addEventListener('touchend',function(e){var b=document.getElementById('lightbox'); if(!b||!b.classList.contains('open'))return; var dx=e.changedTouches[0].clientX-touchStartX; if(Math.abs(dx)>45){dx<0?nextLightbox(e):prevLightbox(e);}},{passive:true});
 </script>
+<script src="/assets/akei-bot.js" defer></script>
 </body>
 </html>
