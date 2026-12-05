@@ -1,0 +1,60 @@
+{
+  "title": "6000 W on the Box, 1000 W in Reality — Inverter Repair",
+  "car": "Minghaoxin 12 V → 230 V car power inverter, labelled “6000 W”",
+  "service": "Electronics Repair",
+  "description": "A Minghaoxin 12 V → 230 V car inverter proudly labelled “6000 W” came in with a failed 230 V output stage. Opening it put things in perspective: the transformer inside is marked “12V 2.0KW”. The unit’s real capability is about 1000 W continuous and up to 2000 W for short peaks — six times less than promised. That gap is exactly how these inverters die: the owner trusts the box and connects a load the power stage cannot handle. The output switches were replaced with genuine Infineon IKW50N65EH5 IGBTs (650 V / 50 A) bought from the official distributor Mouser. After the repair the inverter was tested on the bench: a stable 230 V / 50 Hz at the output. Takeaway: the number on a cheap inverter’s box is marketing, not a specification — look at the transformer, not the sticker.",
+  "tags": [
+    "power inverter",
+    "12V → 230V",
+    "IGBT",
+    "Infineon",
+    "output stage",
+    "component-level repair"
+  ],
+  "image": "/images/cases/chinese-inverter-6000w-12v-230v-repair-01.webp",
+  "gallery": [
+    "/images/cases/chinese-inverter-6000w-12v-230v-repair-01.webp",
+    "/images/cases/chinese-inverter-6000w-12v-230v-repair-02.webp",
+    "/images/cases/chinese-inverter-6000w-12v-230v-repair-03.webp",
+    "/images/cases/chinese-inverter-6000w-12v-230v-repair-04.webp",
+    "/images/cases/chinese-inverter-6000w-12v-230v-repair-05.webp"
+  ],
+  "image_alt": "Chinese 6000 W 12 V to 230 V inverter repair at AKEI Latvia",
+  "meta_description": "Inverter labelled 6000 W — real rating about 1000 W continuous, 2000 W peak. Failed 230 V output stage repaired with genuine Infineon IGBTs. AKEI, Riga.",
+  "date": "2026-12-05",
+  "published": true,
+  "i18n": {
+    "lv": {
+      "title": "6000 W uz kastes, 1000 W patiesībā — invertora remonts",
+      "car": "Minghaoxin 12 V → 230 V auto invertors ar uzrakstu “6000 W”",
+      "service": "Elektronikas remonts",
+      "description": "Minghaoxin 12 V → 230 V auto invertors ar lepnu uzrakstu “6000 W” tika atvests ar bojātu 230 V izejas kaskādi. Atverot korpusu, viss nostājās savās vietās: iekšā esošais transformators ir marķēts “12V 2.0KW”. Ierīces reālās iespējas ir aptuveni 1000 W ilgstoši un līdz 2000 W īslaicīgi — sešas reizes mazāk, nekā solīts. Tieši šīs starpības dēļ invertori arī izdeg: cilvēks tic kastei un pieslēdz slodzi, ko jaudas daļa neiztur. Izejas atslēgas nomainītas pret oriģinālajiem Infineon IKW50N65EH5 (650 V / 50 A), kas iegādāti pie oficiālā izplatītāja Mouser. Pēc remonta invertors pārbaudīts uz stenda: izejā stabili 230 V / 50 Hz. Secinājums: skaitlis uz lēta invertora kastes ir mārketings, nevis raksturlielums — skatieties uz transformatoru, nevis uzlīmi.",
+      "meta_description": "Invertors ar uzrakstu 6000 W — reāli ap 1000 W ilgstoši, 2000 W īslaicīgi. 230 V izejas kaskāde salabota ar oriģinālajiem Infineon IGBT. AKEI, Rīga.",
+      "image_alt": "Ķīniešu 6000 W 12 V–230 V invertora remonts, AKEI Latvija",
+      "tags": [
+        "invertors",
+        "12V → 230V",
+        "IGBT",
+        "Infineon",
+        "izejas kaskāde",
+        "remonts komponentu līmenī"
+      ]
+    },
+    "ru": {
+      "title": "6000 Вт на коробке, 1000 Вт на деле — ремонт инвертора",
+      "car": "Автомобильный инвертор Minghaoxin 12 В → 230 В с надписью «6000 W»",
+      "service": "Ремонт электроники",
+      "description": "Автомобильный инвертор Minghaoxin 12 В → 230 В с гордой надписью «6000 W» поступил с неисправным выходным каскадом 230 В. Вскрытие расставило всё по местам: трансформатор внутри промаркирован «12V 2.0KW». Реальные возможности прибора — около 1000 Вт длительно и до 2000 Вт кратковременно, то есть в шесть раз меньше обещанного. Именно на такой разнице инверторы и сгорают: человек верит коробке и подключает нагрузку, которую силовая часть не выдерживает. Выходные ключи заменены на оригинальные Infineon IKW50N65EH5 (650 В / 50 А), купленные у официального дистрибьютора Mouser. После ремонта прибор проверен на стенде: стабильные 230 В / 50 Гц на выходе. Вывод: цифра на коробке китайского инвертора — это маркетинг, а не характеристика. Перед покупкой смотрите не на наклейку, а на трансформатор.",
+      "meta_description": "Инвертор с надписью 6000 Вт — реально около 1000 Вт длительно и 2000 Вт кратковременно. Выходной каскад 230 В восстановлен на оригинальных IGBT Infineon. AKEI, Рига.",
+      "image_alt": "Ремонт китайского инвертора 6000 Вт 12 В–230 В, AKEI Латвия",
+      "tags": [
+        "инвертор",
+        "12В → 230В",
+        "IGBT",
+        "Infineon",
+        "выходной каскад",
+        "ремонт на компонентном уровне"
+      ]
+    }
+  }
+}
