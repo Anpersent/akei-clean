@@ -1,0 +1,62 @@
+{
+  "title": "Water-Damaged ECU Repair — VW Continental Simos PCR2.1",
+  "car": "Volkswagen diesel — Continental Simos PCR2.1 ECU (03L 907 425 C)",
+  "service": "Module Repair",
+  "description": "A Continental Simos PCR2.1 diesel engine ECU (VW 03L 907 425 C, Infineon TriCore TC1766 processor) came in after water had got inside the housing — the unit would not communicate with the diagnostic tool. The board was fully diagnosed and cleaned of corrosion, then every via between the PCB layers was checked one by one. The water had broken the communication line between the processor and the rest of the unit: the damaged section was restored and the CAN transceiver replaced with a new Infineon part. Result: the ECU talks to diagnostics again, the VIN reads correctly and matches the registration document, and no fault codes are stored.",
+  "tags": [
+    "Continental",
+    "Simos PCR2.1",
+    "VW TDI",
+    "water damage",
+    "CAN line",
+    "via repair",
+    "ECU repair"
+  ],
+  "image": "/images/cases/vw-continental-simos-pcr21-water-damage-ecu-repair-01.webp",
+  "gallery": [
+    "/images/cases/vw-continental-simos-pcr21-water-damage-ecu-repair-01.webp",
+    "/images/cases/vw-continental-simos-pcr21-water-damage-ecu-repair-02.webp",
+    "/images/cases/vw-continental-simos-pcr21-water-damage-ecu-repair-03.webp",
+    "/images/cases/vw-continental-simos-pcr21-water-damage-ecu-repair-04.webp"
+  ],
+  "image_alt": "VW Continental Simos PCR2.1 water-damaged ECU repair at AKEI Latvia",
+  "meta_description": "VW Continental Simos PCR2.1 diesel ECU after water ingress — no communication with diagnostics. Corrosion cleaned, vias checked, CAN line restored. AKEI, Riga.",
+  "date": "2026-12-05",
+  "published": true,
+  "i18n": {
+    "lv": {
+      "title": "Applūdināta vadības bloka remonts — VW Continental Simos PCR2.1",
+      "car": "Volkswagen dīzelis — Continental Simos PCR2.1 bloks (03L 907 425 C)",
+      "service": "Vadības bloku remonts",
+      "description": "Continental Simos PCR2.1 dīzeļdzinēja vadības bloks (VW 03L 907 425 C, procesors Infineon TriCore TC1766) tika atvests pēc tam, kad korpusā bija iekļuvis ūdens — ar diagnostikas iekārtu uz bloku nevarēja pieslēgties. Plate tika pilnībā diagnosticēta un notīrīta no korozijas, pēc tam pa vienai pārbaudītas visas pārejas starp plates slāņiem. Ūdens bija pārrāvis sakaru līniju starp procesoru un pārējām bloka shēmām: bojātais posms atjaunots, CAN raiduztvērējs nomainīts pret jaunu Infineon mikroshēmu. Rezultāts: bloks atkal sazinās ar diagnostiku, VIN nolasās pareizi un sakrīt ar tehnisko pasi, kļūdu kodu nav.",
+      "meta_description": "VW Continental Simos PCR2.1 dīzeļa bloks pēc ūdens iekļūšanas — nav sakaru ar diagnostiku. Korozija notīrīta, pārejas pārbaudītas, CAN līnija atjaunota. AKEI, Rīga.",
+      "image_alt": "VW Continental Simos PCR2.1 applūdināta vadības bloka remonts, AKEI Latvija",
+      "tags": [
+        "Continental",
+        "Simos PCR2.1",
+        "VW TDI",
+        "ūdens bojājums",
+        "CAN līnija",
+        "slāņu pārejas",
+        "bloku remonts"
+      ]
+    },
+    "ru": {
+      "title": "Ремонт блока после воды — VW Continental Simos PCR2.1",
+      "car": "Volkswagen дизель — блок Continental Simos PCR2.1 (03L 907 425 C)",
+      "service": "Ремонт блоков управления",
+      "description": "Моторный блок Continental Simos PCR2.1 (VW 03L 907 425 C, процессор Infineon TriCore TC1766) приехал после попадания воды в корпус — диагностика на связь с ним не выходила. Плату полностью продиагностировали и отмыли от коррозии, затем поочерёдно проверили все межслойные переходы. Вода оборвала линию связи между процессором и остальными узлами блока: повреждённый участок восстановлен, CAN-трансивер заменён на новый от Infineon. Итог: блок снова выходит на связь с диагностикой, VIN читается и совпадает с техпаспортом, ошибок нет.",
+      "meta_description": "Блок Continental Simos PCR2.1 (VW дизель) после воды — нет связи с диагностикой. Коррозия отмыта, переходы проверены, линия CAN восстановлена. AKEI, Рига.",
+      "image_alt": "Ремонт блока VW Continental Simos PCR2.1 после воды, AKEI Латвия",
+      "tags": [
+        "Continental",
+        "Simos PCR2.1",
+        "VW TDI",
+        "после воды",
+        "линия CAN",
+        "межслойные переходы",
+        "ремонт блоков"
+      ]
+    }
+  }
+}
