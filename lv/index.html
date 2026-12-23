@@ -1387,6 +1387,16 @@ gtag('config', 'AW-710916766');
         <label class="form-label">Auto un problēmas apraksts</label>
         <textarea name="message" class="form-textarea" placeholder="Auto marka, modelis, gads. Bloka tips. Kas notika un kādus simptomus redzat..." required></textarea>
       </div>
+      <div class="form-group">
+        <label class="form-label">Kā mūs atradāt? (nav obligāti)</label>
+        <select name="source" class="form-select" data-tag="Kā atrada">
+          <option value="">Izvēlieties...</option>
+          <option value="Google">Google</option>
+          <option value="Paziņas ieteica">Paziņas ieteica</option>
+          <option value="Facebook">Facebook</option>
+          <option value="Cits">Cits</option>
+        </select>
+      </div>
       <button type="submit" class="form-submit">Nosūtīt aprakstu →</button>
     </form>
   </div>
@@ -1510,6 +1520,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
       var data = new URLSearchParams(new FormData(contactForm));
       data.append('elapsed', String(Date.now() - loadedAt));
+
+      // The form backend only passes on known fields, so the source goes into the message text
+      var src = contactForm.querySelector('[name="source"]');
+      if (src && src.value) data.set('message', data.get('message') + '\n\n' + src.dataset.tag + ': ' + src.value);
 
       fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', body: data })
         .catch(function () {})

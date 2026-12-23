@@ -1387,6 +1387,16 @@ gtag('config', 'AW-710916766');
         <label class="form-label">Vehicle & Problem Description</label>
         <textarea name="message" class="form-textarea" placeholder="Car make, model, year. Module type. What happened and what symptoms you see..." required></textarea>
       </div>
+      <div class="form-group">
+        <label class="form-label">How did you find us? (optional)</label>
+        <select name="source" class="form-select" data-tag="How they found us">
+          <option value="">Select...</option>
+          <option value="Google search">Google search</option>
+          <option value="Friends / recommendation">Friends / recommendation</option>
+          <option value="Facebook">Facebook</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
       <button type="submit" class="form-submit">Send Description →</button>
     </form>
   </div>
@@ -1510,6 +1520,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
       var data = new URLSearchParams(new FormData(contactForm));
       data.append('elapsed', String(Date.now() - loadedAt));
+
+      // The form backend only passes on known fields, so the source goes into the message text
+      var src = contactForm.querySelector('[name="source"]');
+      if (src && src.value) data.set('message', data.get('message') + '\n\n' + src.dataset.tag + ': ' + src.value);
 
       fetch(FORM_ENDPOINT, { method: 'POST', mode: 'no-cors', body: data })
         .catch(function () {})
